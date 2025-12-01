@@ -126,12 +126,12 @@ const [todos, setTodos] = useState(() => {
 
 ---
 
-## 📸 Screenshots (optional)
+## 📸 Screenshots
 
 ![Screenshot-Todo App](./scrnshot.png)
 ---
 
-## 📌 Future Improvements
+<!-- ## 📌 Future Improvements
 
 * ✏️ Edit todo text inline
 * 🔍 Search bar
@@ -147,12 +147,4 @@ const [todos, setTodos] = useState(() => {
 Pull requests are welcome!
 If you want to contribute, feel free to fork this repo and submit improvements.
 
----
-
-If you want, I can also generate:
-
-✅ A nice **project thumbnail**
-✅ A version with emojis removed
-✅ A GitHub-friendly **LICENSE file**
-✅ A **better description** based on your style
-Just tell me!
+--- -->
